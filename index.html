@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philippines Baguio Mission</title>
+    <link rel="stylesheet" href="css/fromscatch.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+    <div class="intro-block">
+        <div class="home-links">
+            <a class="home-link" id="home-link" href="resume.html">Return to Resume</a>
+            <a class="home-link" href="webbapp.html">Return to Web App</a>
+        </div>
+        <h1 id="PBM">Philippines Baguio Mission</h1>
+        <p>
+            Welcome to the mission of Baguio!<br>
+            The Philippines Baguio Mission is a mission of The Church of Jesus Christ of Latter-day Saints.
+        </p>
+        <img class="bangued" src="assets/img/BanguedPhoto.jpg" alt="A view of Bangued">
+    </div>
+        <div class="regions" aria-labelledby="regions-heading">
+            <p id="regions-heading">Baguio Mission has multiple different regions:</p>
+            <ol>
+                <li>
+                    Benguet
+                    <ul>
+                        <li>La Trinidad</li>
+                        <li>Baguio City</li>
+                    </ul>
+                </li>
+                <li>
+                    Ilocos Sur
+                    <ul>
+                        <li>Candon</li>
+                    </ul>
+                </li>
+                <li>
+                    La Union
+                    <ul>
+                        <li>San Fernando</li>
+                        <li>Bangar</li>
+                        <li>Bauang</li>
+                        <li>Agoo</li>
+                    </ul>
+                </li>
+                <li>
+                    Abra
+                    <ul>
+                        <li>Bangued</li>
+                        <li>Tayum</li>
+                        <li>La Paz</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+
+        <div class="video" aria-labelledby="video-heading">
+            <h2 id="video-heading">Check out this Baguio City food guide!</h2>
+            <iframe
+                src="https://www.youtube.com/embed/bQVEuiOPr08?si=4qNmw9aCBlco4cGg"
+                title="Baguio City food guide"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="map" aria-labelledby="map-heading">
+            <h2 id="map-heading">Check out this map of the languages of the Philippines!</h2>
+            <div class="tableauPlaceholder" id="viz1797448424079">
+                <noscript>
+                    <a href="#">
+                        <img
+                            src="https://public.tableau.com/static/images/F6/F6TGJYB7C/1_rss.png"
+                            alt="Languages of the Philippines map">
+                    </a>
+                </noscript>
+                <object class="tableauViz" aria-label="Interactive map of languages of the Philippines">
+                    <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+                    <param name="embed_code_version" value="3">
+                    <param name="path" value="shared&#47;F6TGJYB7C">
+                    <param name="toolbar" value="yes">
+                    <param name="static_image" value="https://public.tableau.com/static/images/F6/F6TGJYB7C/1.png">
+                    <param name="animate_transition" value="yes">
+                    <param name="display_static_image" value="yes">
+                    <param name="display_spinner" value="yes">
+                    <param name="display_overlay" value="yes">
+                    <param name="display_count" value="yes">
+                    <param name="language" value="en-US">
+                </object>
+            </div>
+        </div>
+    </main>
+    <div class="anchor">
+        <a href="#home-link">Back to top</a>
+    </div>
+    <script>
+        const tableauContainer = document.getElementById("viz1797448424079");
+        const tableauViz = tableauContainer.querySelector(".tableauViz");
+        const containerWidth = tableauContainer.offsetWidth;
+
+        if (containerWidth > 800) {
+            tableauViz.style.width = `${Math.min(containerWidth, 1200)}px`;
+            tableauViz.style.height = "736px";
+        } else if (containerWidth > 500) {
+            tableauViz.style.width = "100%";
+            tableauViz.style.height = `${containerWidth * 0.75}px`;
+        } else {
+            tableauViz.style.width = "100%";
+            tableauViz.style.height = `${containerWidth * 1.77}px`;
+        }
+
+        const tableauScript = document.createElement("script");
+        tableauScript.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+        tableauViz.parentNode.insertBefore(tableauScript, tableauViz);
+    </script>
+</body>
+</html>
