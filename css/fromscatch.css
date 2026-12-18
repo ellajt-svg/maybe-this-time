@@ -4,7 +4,7 @@ body {
     min-height: 100vh;
     margin: 0;
     background-color: #0A3323;
-    color: #B5728A;
+    color: #D7B2BF;
     text-align: center;
     font-family: "Montserrat", sans-serif;
 }
@@ -34,7 +34,7 @@ main {
 }
 
 .home-link {
-    color: #B5728A;
+    color: #D7B2BF;
     font-family: "Montserrat", sans-serif;
 }
 
@@ -54,7 +54,7 @@ main {
     font-size: 1.6rem;
     text-align: left;
     color: #0A3323;
-    background-color: #839958;
+    background-color: #8FA66A;
     border-radius: 18px;
 
 }
@@ -99,7 +99,7 @@ main {
     padding: 8px;
     margin-top: auto;
     box-sizing: border-box;
-    background-color: #839958;
+    background-color: #8FA66A;
     text-align: center;
     font-family: "Bungee", "Montserrat", sans-serif;
 }
