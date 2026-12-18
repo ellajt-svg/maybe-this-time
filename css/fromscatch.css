@@ -21,6 +21,10 @@ main {
     border: 2px solid #839958;
     border-radius: 12px;
 }
+
+.intro-block p {
+    font-size: clamp(1.1rem, 2vw, 1.25rem);
+}
 .home-links {
     display: flex;
     justify-content: flex-end;
@@ -47,6 +51,7 @@ main {
     max-width: 700px;
     margin: 20px auto;
     padding: 20px 28px;
+    font-size: 1.5rem;
     text-align: left;
     color: #0A3323;
     background-color: #839958;
